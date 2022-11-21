@@ -45,3 +45,8 @@
 * Logged in users can upload a photo on a spot that they have created.
 * Logged in users can delete a photo they have posted.
 * Logged in or logged out users can view all photos on the spots page.
+
+## Messages
+* Logged in users can send messages.
+* Logged in users can view the messages they've sent and received.
+* Logged in users can delete messages they've sent. 
