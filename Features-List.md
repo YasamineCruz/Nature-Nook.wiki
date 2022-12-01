@@ -12,8 +12,6 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in.
-* Users can create, read, update, delete a user photo to represent themselves.
-* Logged in users can go to their profile page which displays their photos and albums.
 * Logged out users are directed to a page displaying a the Nature Nook Splash Page.
 
 ---
